@@ -1,0 +1,13 @@
+.container{
+    width: 20%;
+    height: 50%;
+    background-color: orange;
+    text-align: center;
+    border: 2px solid rgb(30, 184, 211);
+    margin: auto;
+    margin-top: 120px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+
+}
