@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mouseover Background Color</title>
+  <style>
+    body {
+      transition: background-color 0.3s;
+    }
+    #hoverArea {
+      width: 300px;
+      height: 150px;
+      background-color: lightgray;
+      text-align: center;
+      line-height: 150px;
+      font-size: 20px;
+      margin: 100px auto;
+      border-radius: 10px;
+      cursor: pointer;
+       transition: transform  0.3s; 
+    }
+    :hover{
+        transform: scale(0.9);
+    }
+  </style>
+</head>
+<body>
+
+<div id="hoverArea">Hover over me!</div>
+
+<script>
+  const hoverBox = document.getElementById("hoverArea");
+
+  hoverBox.addEventListener("mouseover", function() {
+    document.body.style.backgroundColor = "#a2d2ff"; // Light blue
+  });
+
+  hoverBox.addEventListener("mouseout", function() {
+    document.body.style.backgroundColor = "white"; // Reset
+  });
+</script>
+
+</body>
+</html>

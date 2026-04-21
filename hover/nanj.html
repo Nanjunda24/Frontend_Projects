@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Keyboard Input Logger</title>
+</head>
+<body>
+
+<h2>Press any key on your keyboard</h2>
+<b id="output"> </b>
+
+<script>
+  // Listen for keydown event on the whole page
+  document.addEventListener("keydown", function(event) {
+    // Log the key to the console
+    console.log("Key pressed: " + event.key);
+
+    // Display on the page
+    document.getElementById("output").textContent = "Key pressed: " + event.key;
+  });
+</script>
+
+</body>
+</html>
